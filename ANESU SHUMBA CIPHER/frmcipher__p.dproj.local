@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2020/11/07 22:20:49.885.pas,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit4.pas=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmencrypt_u.pas</Transaction>
+    <Transaction>2020/11/07 22:20:49.898.dfm,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit4.dfm=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmencrypt_u.dfm</Transaction>
+    <Transaction>2020/11/07 22:24:55.650.pas,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit4.pas=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmdecrypt_u.pas</Transaction>
+    <Transaction>2020/11/07 22:24:55.650.dfm,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit4.dfm=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmdecrypt_u.dfm</Transaction>
+    <Transaction>2020/11/07 22:27:28.662.pas,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit3.pas=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmcipher_u.pas</Transaction>
+    <Transaction>2020/11/07 22:27:28.662.dfm,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Unit3.dfm=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmcipher_u.dfm</Transaction>
+    <Transaction>2020/11/07 22:27:37.058.dproj,C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\Project3.dproj=C:\Users\WJ (Gaming PC)\Documents\RAD Studio\Projects\frmcipher__p.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

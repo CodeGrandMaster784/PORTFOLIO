@@ -1,0 +1,65 @@
+unit frmdecrypt_u;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs, ExtCtrls, StdCtrls;
+
+type
+  Tfrmdecrypt = class(TForm)
+    Panel1: TPanel;
+    btnback1: TButton;
+    Button1: TButton;
+    pnlhead2: TPanel;
+    Label1: TLabel;
+    edtsc2: TEdit;
+    edtdecrypt: TEdit;
+    lblm2: TLabel;
+    mmodisplay: TMemo;
+    procedure btnback1Click(Sender: TObject);
+    procedure Button1Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  frmdecrypt: Tfrmdecrypt;
+
+implementation
+
+  uses frmcipher_u;
+
+{$R *.dfm}
+
+procedure Tfrmdecrypt.btnback1Click(Sender: TObject);
+begin
+  frmcipher.Show;
+  self.Hide;
+end;
+
+procedure Tfrmdecrypt.Button1Click(Sender: TObject);
+var
+  sInput: string;
+  iCount, iLength ,iSecretCode : Integer;
+begin
+
+  //input
+  iSecretCode   := StrToInt (edtsc2.Text);
+  sInput        := edtdecrypt.Text;
+  iLength       := Length(sInput);
+
+  //processing
+
+FOR iCount := 1 to iLength do
+ begin
+  sInput[iCount] := chr(ord(sInput[iCount])-isecretcode);
+ end;
+  //output
+
+  mmodisplay.Lines.Add (sInput);
+end;
+
+end.

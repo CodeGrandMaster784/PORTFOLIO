@@ -1,0 +1,87 @@
+object frmcipher: Tfrmcipher
+  Left = 0
+  Top = 0
+  Caption = 'A.S CIPHERS'
+  ClientHeight = 334
+  ClientWidth = 485
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object pnl1: TPanel
+    Left = 0
+    Top = -24
+    Width = 505
+    Height = 369
+    TabOrder = 0
+    object Label1: TLabel
+      Left = 224
+      Top = 40
+      Width = 31
+      Height = 13
+      Caption = 'Label1'
+    end
+    object Label2: TLabel
+      Left = 232
+      Top = 328
+      Width = 31
+      Height = 13
+      Caption = 'Label2'
+    end
+    object btnencrypt: TButton
+      Left = 160
+      Top = 113
+      Width = 161
+      Height = 33
+      Caption = 'ENCRYPT MESSAGE'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 0
+      OnClick = btnencryptClick
+    end
+    object Button2: TButton
+      Left = 160
+      Top = 169
+      Width = 161
+      Height = 33
+      Caption = 'DECRYPT MESSAGE'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 1
+      OnClick = Button2Click
+    end
+    object BitBtn1: TBitBtn
+      Left = 400
+      Top = 256
+      Width = 75
+      Height = 25
+      DoubleBuffered = True
+      Kind = bkClose
+      ParentDoubleBuffered = False
+      TabOrder = 2
+    end
+    object BitBtn2: TBitBtn
+      Left = 400
+      Top = 225
+      Width = 75
+      Height = 25
+      DoubleBuffered = True
+      Kind = bkRetry
+      ParentDoubleBuffered = False
+      TabOrder = 3
+    end
+  end
+end
